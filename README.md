@@ -5,11 +5,11 @@ An openFPGA core for the Analogue Pocket that runs Midway's **Wolf Unit** arcade
 | Game | MAME set | ROM file |
 |---|---|---|
 | NBA Hangtime (L1.3) | `nbahangt.zip` | `nbahangt.rom` |
-| NBA Maximum Hangtime (L1.03) | `nbamht.zip` | `nbamht.rom` |
+| NBA Maximum Hangtime (L1.03) | `nbamht.zip` + `nbahangt.zip` | `nbamht.rom` |
 
 It appears on the Pocket under **Arcade > NBA Hangtime**. Tested on hardware: full speed, sound, CMOS saves, DIP switch menus.
 
-NBA Maximum Hangtime runs on the same hardware with the same settings, but has not yet been tested on a Pocket; reports welcome.
+NBA Maximum Hangtime is included and tested too. Its ROM file is built from nbamht.zip together with its parent set nbahangt.zip (see the README in the zip).
 
 ## Install
 1. Download the latest zip from **Releases** and unzip it onto the root of your SD card.
