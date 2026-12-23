@@ -27,3 +27,9 @@ B Shoot / Block, A Pass / Steal, R Turbo, Select Coin, Start Start. Core Setting
 
 ## Source and license
 GPL-3.0 (see `LICENSE`). This core uses the same bitstream and source as the [Mortal Kombat 3 / UMK3 core](https://github.com/emdavfpga-code/openFPGA-MortalKombat3); the complete source (Quartus project, tools, simulation) is in its [v0.1.0 release](https://github.com/emdavfpga-code/openFPGA-MortalKombat3/releases/tag/v0.1.0). NBA Hangtime is a trademark of its owners; this project contains no game code or data.
+
+## Support
+
+This core is free and always will be. If you'd like to support my Pocket porting work, you can [buy me a coffee](https://buymeacoffee.com/emdavfpgav).
+
+<a href="https://buymeacoffee.com/emdavfpgav"><img src="https://raw.githubusercontent.com/emdavfpga-code/openFPGA-Battletoads/1a2ee0d9f5565688d263b91995d32ef1c2679331/docs/images/buy-me-a-coffee-qr.png" alt="Buy Me a Coffee QR code" width="180"></a>
